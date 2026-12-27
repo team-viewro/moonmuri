@@ -1,0 +1,80 @@
+# Moonmuri (문무리)
+
+> A period calendar app for two people, for iPhone and Android, in 18 languages. No sign-up. Users choose what a partner can see, and shared data is end-to-end encrypted.
+
+Predictions are for reference only and are not a diagnosis or birth control. Status: not yet released.
+
+## FAQ
+
+### What is Moonmuri?
+Moonmuri is a period calendar for two. You log your cycle and how you feel, then share only the items you choose with your partner. It estimates your next period, PMS and ovulation, and lets you track symptoms of conditions such as adenomyosis and endometriosis.
+
+### Can an iPhone and an Android phone share a period calendar?
+Yes. One of you can use an iPhone and the other an Android phone. There is no sign-up: you connect with a single invite code.
+
+### Does sharing with a partner cost anything?
+It is free right now. Connecting, requests, messages and updates do not cost anything.
+
+### Can my partner see everything I log?
+No. You decide item by item, for example cycle, symptoms or mood. Notes are never sent to your partner, and you can pause sharing at any time.
+
+### Can I share my period calendar with my mother or a friend?
+Yes. Besides your partner, you can add up to five people who can only view. You choose what each person sees, and messages and requests stay between you and your partner.
+
+### Can someone view it without installing the app?
+Yes. Send a web link and they can see your period dates and predictions in a browser. The link works only in the first browser that opens it.
+
+### Does it work for couples who both have periods?
+Yes. Each of you logs your own cycle, and you can see each other’s.
+
+### Where is my period data stored?
+On your phone. A server is used only if you turn on sharing or automatic backup, and the data is encrypted on your phone first, so the server cannot read it.
+
+### Can I move from another period tracker?
+Yes. Tap the start dates of your past periods to bring them over, or import from Apple Health on iPhone.
+
+### How accurate are the predictions?
+Nobody can name the exact day of your next period. Moonmuri uses your past cycles and shows how many days earlier or later it could be. Predictions are for reference and must not be used as birth control.
+
+## 자주 묻는 질문
+
+### 문무리는 어떤 앱인가요?
+문무리는 생리 주기와 컨디션을 적고, 내가 고른 항목만 파트너와 나누는 생리 달력 앱이에요. 다음 생리와 PMS, 배란 예상일을 보여주고, 자궁선근증이나 자궁내막증 같은 질환의 증상도 기록할 수 있어요.
+
+### iPhone과 Android끼리도 공유할 수 있나요?
+네. 한 사람은 iPhone, 다른 사람은 Android를 써도 연결돼요. 회원가입 없이 초대 코드 하나를 보내면 돼요.
+
+### 파트너와 공유하는 데 돈이 드나요?
+지금은 무료예요. 연결, 부탁, 한마디, 소식 알림 모두 돈을 받지 않아요.
+
+### 파트너가 내 기록을 전부 보나요?
+아니요. 주기, 증상, 기분처럼 항목마다 보여줄지 직접 정해요. 메모는 상대에게 보내지 않고, 언제든 공유를 멈출 수 있어요.
+
+### 엄마나 친구에게도 보여줄 수 있나요?
+네. 파트너 말고도 다섯 명까지 보기만 하는 사람을 더할 수 있어요. 사람마다 보여줄 것을 따로 정하고, 한마디와 부탁은 파트너와만 나눠요.
+
+### 상대가 앱을 설치하지 않아도 볼 수 있나요?
+네. 웹 링크를 보내면 앱 없이 생리 날짜와 예상일을 볼 수 있어요. 링크는 처음 연 브라우저에서만 열려요.
+
+### 둘 다 생리하는 커플도 쓸 수 있나요?
+네. 각자 자기 주기를 적으면서 서로의 주기를 함께 볼 수 있어요.
+
+### 내 생리 기록은 어디에 저장되나요?
+내 폰에 저장돼요. 공유나 자동 백업을 켰을 때만 서버를 쓰는데, 폰에서 암호화해서 보내기 때문에 서버는 내용을 읽을 수 없어요.
+
+### 쓰던 생리 앱에서 옮겨 올 수 있나요?
+네. 지난 생리 시작일을 눌러서 옮기거나, iPhone에서는 건강 앱의 기록을 가져올 수 있어요.
+
+### 예측은 얼마나 정확한가요?
+누구도 다음 생리일을 하루로 정확히 맞힐 수는 없어요. 문무리는 지난 주기를 바탕으로 앞뒤로 며칠 달라질 수 있는지 함께 보여줘요. 예측은 참고용이고 피임 방법으로 쓰면 안 돼요.
+
+## Pages
+
+- [How to support your partner during their period](https://team-viewro.github.io/moonmuri/partner-en.html): Ask what they need first, offer warmth for cramps, and quietly take some chores off their hands. Asking works better than guessing.
+- [생리 중인 여자친구, 아내를 돕는 방법](https://team-viewro.github.io/moonmuri/partner.html): 생리 중인 파트너에게는 무엇이 필요한지 먼저 묻고, 배를 따뜻하게 해 주고, 집안일을 조용히 덜어 주는 것이 도움이 돼요. 짐작해서 말하기보다 물어보는 편이 좋아요.
+- [What is a normal menstrual cycle length?](https://team-viewro.github.io/moonmuri/cycle-en.html): The average adult cycle is about 28 days, and 21 to 35 days is considered normal. Count from the first day of one period to the day before the next one starts.
+- [정상 생리 주기는 며칠일까? 배란일과 불규칙한 생리](https://team-viewro.github.io/moonmuri/cycle.html): 성인의 생리 주기는 평균 28일쯤이고, 21일에서 35일 사이면 보통 규칙적인 범위로 봐요. 주기는 생리 첫날부터 다음 생리 첫날 전날까지 세요.
+- [What to track before an adenomyosis appointment](https://team-viewro.github.io/moonmuri/adenomyosis-en.html): Note your pain days and scores, how heavy the bleeding was, which medicines helped, and how much daily life was affected.
+- [자궁선근증 증상 기록, 진료 전에 무엇을 적을까](https://team-viewro.github.io/moonmuri/adenomyosis.html): 진료 전에는 아픈 날과 통증 점수, 출혈량, 먹은 약과 효과, 생활이 얼마나 힘들었는지를 적어 두면 증상을 설명하기 쉬워요. 의사는 진료 때 생리에 대해 먼저 물어봐요.
+- [Privacy policy](https://team-viewro.github.io/moonmuri/privacy-en.html)
+- [개인정보 처리방침](https://team-viewro.github.io/moonmuri/privacy.html)
